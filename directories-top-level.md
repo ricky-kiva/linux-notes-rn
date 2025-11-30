@@ -1,0 +1,12 @@
+- `/bin`  - essential command binaries
+- `/sbin` - system binaries (admin commands)
+- `/etc`  - configuration files
+- `/usr`  - user programs and libraries
+- `/var`  - variable files (logs, spool)
+- `/home` - home directories of normal users
+- `/root` - root user's home directory
+- `/tmp`  - temporary files
+- `/lib`  - essential shared libraries
+- `/dev`  - device files
+- `/proc` - kernel and process info
+- `/sys`  - system info
